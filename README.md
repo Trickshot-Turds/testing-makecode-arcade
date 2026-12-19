@@ -1,4 +1,5 @@
 # MakeCode Arcade AI Toolkit
+for PXT/arcade
 
 A customizable, offline AI and neural-network toolkit for MakeCode Arcade.
 
